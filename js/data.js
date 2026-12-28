@@ -536,6 +536,356 @@ window.PROJECTS = [
         ]
       ]
     }
+  },
+  {
+    "title": {
+      "fr": "FileCrypto : chiffrement et signature de fichiers",
+      "en": "FileCrypto: file encryption and signing"
+    },
+    "year": {
+      "fr": "En cours",
+      "en": "In progress"
+    },
+    "category": "Crypto",
+    "stack": [
+      "Python",
+      "AES-256-GCM",
+      "Ed25519"
+    ],
+    "bullets": {
+      "fr": [
+        "Outil en ligne de commande pour chiffrer, hacher et signer des fichiers.",
+        "AES-256-GCM avec clé dérivée par scrypt, signatures Ed25519."
+      ],
+      "en": [
+        "Command-line tool to encrypt, hash and sign files.",
+        "AES-256-GCM with a scrypt-derived key, Ed25519 signatures."
+      ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Contenu",
+          [
+            "Outil en ligne de commande pour chiffrer, hacher et signer des fichiers.",
+            "AES-256-GCM avec clé dérivée par scrypt, signatures Ed25519."
+          ]
+        ],
+        [
+          "Statut",
+          [
+            "En cours : code et guide publiés dans le dépôt, résultats à venir."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "Content",
+          [
+            "Command-line tool to encrypt, hash and sign files.",
+            "AES-256-GCM with a scrypt-derived key, Ed25519 signatures."
+          ]
+        ],
+        [
+          "Status",
+          [
+            "In progress: code and guide in the repository, results to come."
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "title": {
+      "fr": "Détection d’anomalies SOC",
+      "en": "SOC anomaly detection"
+    },
+    "year": {
+      "fr": "En cours",
+      "en": "In progress"
+    },
+    "category": "SOC",
+    "stack": [
+      "Python",
+      "scikit-learn",
+      "Isolation Forest"
+    ],
+    "bullets": {
+      "fr": [
+        "Détection d’anomalies dans des journaux d’authentification SSH.",
+        "Première version sur données synthétiques."
+      ],
+      "en": [
+        "Anomaly detection on SSH authentication logs.",
+        "First version on synthetic data."
+      ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Contenu",
+          [
+            "Détection d’anomalies dans des journaux d’authentification SSH.",
+            "Première version sur données synthétiques."
+          ]
+        ],
+        [
+          "Statut",
+          [
+            "En cours : code et guide publiés dans le dépôt, résultats à venir."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "Content",
+          [
+            "Anomaly detection on SSH authentication logs.",
+            "First version on synthetic data."
+          ]
+        ],
+        [
+          "Status",
+          [
+            "In progress: code and guide in the repository, results to come."
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "title": {
+      "fr": "Red teaming d’un chatbot RAG",
+      "en": "RAG chatbot red teaming"
+    },
+    "year": {
+      "fr": "En cours",
+      "en": "In progress"
+    },
+    "category": "IA",
+    "stack": [
+      "Python",
+      "Ollama",
+      "OWASP LLM Top 10"
+    ],
+    "bullets": {
+      "fr": [
+        "Chatbot local volontairement vulnérable à l’injection de prompt.",
+        "Objectif : comparer les fuites avant et après garde-fous."
+      ],
+      "en": [
+        "Local chatbot deliberately vulnerable to prompt injection.",
+        "Goal: compare leaks before and after guardrails."
+      ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Contenu",
+          [
+            "Chatbot local volontairement vulnérable à l’injection de prompt.",
+            "Objectif : comparer les fuites avant et après garde-fous."
+          ]
+        ],
+        [
+          "Statut",
+          [
+            "En cours : code et guide publiés dans le dépôt, résultats à venir."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "Content",
+          [
+            "Local chatbot deliberately vulnerable to prompt injection.",
+            "Goal: compare leaks before and after guardrails."
+          ]
+        ],
+        [
+          "Status",
+          [
+            "In progress: code and guide in the repository, results to come."
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "title": {
+      "fr": "Labo de sécurité Kubernetes",
+      "en": "Kubernetes security lab"
+    },
+    "year": {
+      "fr": "En cours",
+      "en": "In progress"
+    },
+    "category": "Cloud",
+    "stack": [
+      "Kubernetes",
+      "Kyverno",
+      "Falco",
+      "Trivy"
+    ],
+    "bullets": {
+      "fr": [
+        "Labo de durcissement d’un cluster local kind.",
+        "Pod Security, NetworkPolicy, admission Kyverno et détection Falco."
+      ],
+      "en": [
+        "Hardening lab on a local kind cluster.",
+        "Pod Security, NetworkPolicy, Kyverno admission and Falco detection."
+      ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Contenu",
+          [
+            "Labo de durcissement d’un cluster local kind.",
+            "Pod Security, NetworkPolicy, admission Kyverno et détection Falco."
+          ]
+        ],
+        [
+          "Statut",
+          [
+            "En cours : code et guide publiés dans le dépôt, résultats à venir."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "Content",
+          [
+            "Hardening lab on a local kind cluster.",
+            "Pod Security, NetworkPolicy, Kyverno admission and Falco detection."
+          ]
+        ],
+        [
+          "Status",
+          [
+            "In progress: code and guide in the repository, results to come."
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "title": {
+      "fr": "Infrastructure sécurisée as code",
+      "en": "Secure infrastructure as code"
+    },
+    "year": {
+      "fr": "En cours",
+      "en": "In progress"
+    },
+    "category": "Cloud",
+    "stack": [
+      "Terraform",
+      "Docker",
+      "Ansible",
+      "Checkov"
+    ],
+    "bullets": {
+      "fr": [
+        "Réseaux et conteneurs durcis décrits avec Terraform.",
+        "Playbook Ansible de durcissement Linux."
+      ],
+      "en": [
+        "Hardened networks and containers described with Terraform.",
+        "Ansible playbook for Linux hardening."
+      ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Contenu",
+          [
+            "Réseaux et conteneurs durcis décrits avec Terraform.",
+            "Playbook Ansible de durcissement Linux."
+          ]
+        ],
+        [
+          "Statut",
+          [
+            "En cours : code et guide publiés dans le dépôt, résultats à venir."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "Content",
+          [
+            "Hardened networks and containers described with Terraform.",
+            "Ansible playbook for Linux hardening."
+          ]
+        ],
+        [
+          "Status",
+          [
+            "In progress: code and guide in the repository, results to come."
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "title": {
+      "fr": "Pentest web : OWASP Juice Shop",
+      "en": "Web pentest: OWASP Juice Shop"
+    },
+    "year": {
+      "fr": "En cours",
+      "en": "In progress"
+    },
+    "category": "Red Team",
+    "stack": [
+      "Burp Suite",
+      "Docker",
+      "OWASP"
+    ],
+    "bullets": {
+      "fr": [
+        "Audit d’une application volontairement vulnérable, en local.",
+        "Méthode OWASP WSTG et modèle de rapport."
+      ],
+      "en": [
+        "Audit of a deliberately vulnerable application, run locally.",
+        "OWASP WSTG method and report template."
+      ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Contenu",
+          [
+            "Audit d’une application volontairement vulnérable, en local.",
+            "Méthode OWASP WSTG et modèle de rapport."
+          ]
+        ],
+        [
+          "Statut",
+          [
+            "En cours : code et guide publiés dans le dépôt, résultats à venir."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "Content",
+          [
+            "Audit of a deliberately vulnerable application, run locally.",
+            "OWASP WSTG method and report template."
+          ]
+        ],
+        [
+          "Status",
+          [
+            "In progress: code and guide in the repository, results to come."
+          ]
+        ]
+      ]
+    }
   }
 ];
 /* Tactiques MITRE ATT&CK (matrice Enterprise). `lit` = couvert par une règle que j'ai écrite. */
