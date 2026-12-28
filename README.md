@@ -13,11 +13,12 @@
 - Security Automation with Python
 
 ## Featured Projects
-- SOC Monitoring & Detection with Wazuh
-- MITRE ATT&CK-based Threat Detection
-- API Security Testing
-- Network Vulnerability Assessment
-- MedChain – Blockchain Healthcare Application
+- SOC: network detection and monitoring (Wazuh, Suricata, Snort, Kibana, Zabbix)
+- Container red teaming and hardening ([team repository](https://github.com/ilias-larabi/pfa-cross-vm-container-escape-))
+- Digital forensics: Windows investigation (Volatility 3, MITRE ATT&CK)
+- AI Cyber Shield: anti-spam mail gateway (BERT, FastAPI, React)
+- AutoPentest: AI penetration-testing agent ([team repository](https://github.com/ilias-larabi/autopentest-agent))
+- PromptShield AI: LLM chatbot protection ([repository](https://github.com/Yassineelmostachrik/promptshield-ai))
 
 ## Technical Skills
 **Security:** Wazuh, Nmap, Nessus, Burp Suite, OWASP  

@@ -16,6 +16,64 @@ window.SITE = {
 window.PROJECTS = [
   {
     "title": {
+      "fr": "SOC : détection et supervision réseau",
+      "en": "SOC: network detection and monitoring"
+    },
+    "year": {
+      "fr": "2026",
+      "en": "2026"
+    },
+    "category": "SOC",
+    "stack": [
+      "Wazuh",
+      "Suricata",
+      "Snort",
+      "Kibana",
+      "Zabbix"
+    ],
+    "bullets": {
+      "fr": [
+        "Détection et supervision réseau avec Wazuh, Suricata, Snort, Kibana et Zabbix.",
+        "Validation sur scénarios simulés."
+      ],
+      "en": [
+        "Network detection and monitoring with Wazuh, Suricata, Snort, Kibana and Zabbix.",
+        "Validated on simulated scenarios."
+      ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Réalisation",
+          [
+            "Détection et supervision réseau avec Wazuh, Suricata, Snort, Kibana et Zabbix."
+          ]
+        ],
+        [
+          "Résultats",
+          [
+            "Détections validées sur des scénarios simulés."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "What was done",
+          [
+            "Network detection and monitoring with Wazuh, Suricata, Snort, Kibana and Zabbix."
+          ]
+        ],
+        [
+          "Results",
+          [
+            "Detections validated on simulated scenarios."
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "title": {
       "fr": "Red Teaming et durcissement de conteneurs",
       "en": "Container red teaming and hardening"
     },
@@ -101,136 +159,6 @@ window.PROJECTS = [
   },
   {
     "title": {
-      "fr": "AutoPentest : agent IA de test d’intrusion",
-      "en": "AutoPentest: AI penetration-testing agent"
-    },
-    "year": {
-      "fr": "Déc. 2026",
-      "en": "Dec. 2026"
-    },
-    "category": "IA",
-    "stack": [
-      "LangGraph",
-      "Ollama",
-      "Nmap",
-      "Nikto"
-    ],
-    "bullets": {
-      "fr": [
-        "Agent de test d’intrusion, évalué sur une cible contrôlée.",
-        "Liste blanche, validation humaine et journal d’audit."
-      ],
-      "en": [
-        "Penetration-testing agent, evaluated on a controlled target.",
-        "Allow-list, human approval and audit log."
-      ]
-    },
-    "details": {
-      "fr": [
-        [
-          "Contexte",
-          [
-            "Projet du module Ethical Hacking en trinôme. L’agent travaille dans un laboratoire isolé : il détecte et documente, sans outil d’exploitation."
-          ]
-        ],
-        [
-          "Réalisation",
-          [
-            "Agent LangGraph qui pilote Nmap, WhatWeb et Nikto, avec un LLM local (Ollama) et un planificateur à règles.",
-            "Liste blanche, validation humaine, kill switch et journal d’audit chaîné par SHA-256."
-          ]
-        ],
-        [
-          "Mon rôle",
-          [
-            "Rapport, présentation et vidéo de démonstration."
-          ]
-        ]
-      ],
-      "en": [
-        [
-          "Context",
-          [
-            "Ethical Hacking course project, team of three. The agent works in an isolated lab: it detects and documents, with no exploitation tool."
-          ]
-        ],
-        [
-          "What was done",
-          [
-            "LangGraph agent driving Nmap, WhatWeb and Nikto, with a local LLM (Ollama) and a rule-based planner.",
-            "Allow-list, human approval, kill switch and SHA-256 chained audit log."
-          ]
-        ],
-        [
-          "My role",
-          [
-            "Report, slides and demo video."
-          ]
-        ]
-      ]
-    },
-    "link": "https://github.com/ilias-larabi/autopentest-agent"
-  },
-  {
-    "title": {
-      "fr": "SOC : détection et supervision réseau",
-      "en": "SOC: network detection and monitoring"
-    },
-    "year": {
-      "fr": "2026",
-      "en": "2026"
-    },
-    "category": "SOC",
-    "stack": [
-      "Wazuh",
-      "Suricata",
-      "Snort",
-      "Kibana",
-      "Zabbix"
-    ],
-    "bullets": {
-      "fr": [
-        "Détection et supervision réseau avec Wazuh, Suricata, Snort, Kibana et Zabbix.",
-        "Validation sur scénarios simulés."
-      ],
-      "en": [
-        "Network detection and monitoring with Wazuh, Suricata, Snort, Kibana and Zabbix.",
-        "Validated on simulated scenarios."
-      ]
-    },
-    "details": {
-      "fr": [
-        [
-          "Réalisation",
-          [
-            "Détection et supervision réseau avec Wazuh, Suricata, Snort, Kibana et Zabbix."
-          ]
-        ],
-        [
-          "Résultats",
-          [
-            "Détections validées sur des scénarios simulés."
-          ]
-        ]
-      ],
-      "en": [
-        [
-          "What was done",
-          [
-            "Network detection and monitoring with Wazuh, Suricata, Snort, Kibana and Zabbix."
-          ]
-        ],
-        [
-          "Results",
-          [
-            "Detections validated on simulated scenarios."
-          ]
-        ]
-      ]
-    }
-  },
-  {
-    "title": {
       "fr": "Digital Forensics : investigation Windows",
       "en": "Digital forensics: Windows investigation"
     },
@@ -281,77 +209,6 @@ window.PROJECTS = [
           [
             "Persistence mechanisms and event timeline.",
             "Indicators of compromise and MITRE ATT&CK mapping."
-          ]
-        ]
-      ]
-    }
-  },
-  {
-    "title": {
-      "fr": "PromptShield AI : protection de chatbot LLM",
-      "en": "PromptShield AI: LLM chatbot protection"
-    },
-    "year": {
-      "fr": "Déc. 2026",
-      "en": "Dec. 2026"
-    },
-    "category": "IA",
-    "stack": [
-      "Python",
-      "SVM",
-      "FastAPI",
-      "Streamlit"
-    ],
-    "bullets": {
-      "fr": [
-        "Détection de prompt injection par règles et SVM.",
-        "API FastAPI, interface Streamlit et 54 tests automatisés."
-      ],
-      "en": [
-        "Prompt injection detection using rules and an SVM.",
-        "FastAPI API, Streamlit interface and 54 automated tests."
-      ]
-    },
-    "details": {
-      "fr": [
-        [
-          "Contexte",
-          [
-            "Protéger un chatbot basé sur un LLM contre l’injection de prompt."
-          ]
-        ],
-        [
-          "Réalisation",
-          [
-            "Détection par règles et classifieur SVM.",
-            "API FastAPI et interface Streamlit."
-          ]
-        ],
-        [
-          "Résultats",
-          [
-            "54 tests automatisés."
-          ]
-        ]
-      ],
-      "en": [
-        [
-          "Context",
-          [
-            "Protect an LLM-based chatbot against prompt injection."
-          ]
-        ],
-        [
-          "What was done",
-          [
-            "Detection using rules and an SVM classifier.",
-            "FastAPI API and Streamlit interface."
-          ]
-        ],
-        [
-          "Results",
-          [
-            "54 automated tests."
           ]
         ]
       ]
@@ -430,6 +287,150 @@ window.PROJECTS = [
         ]
       ]
     }
+  },
+  {
+    "title": {
+      "fr": "AutoPentest : agent IA de test d’intrusion",
+      "en": "AutoPentest: AI penetration-testing agent"
+    },
+    "year": {
+      "fr": "Déc. 2026",
+      "en": "Dec. 2026"
+    },
+    "category": "IA",
+    "stack": [
+      "LangGraph",
+      "Ollama",
+      "Nmap",
+      "Nikto"
+    ],
+    "bullets": {
+      "fr": [
+        "Agent de test d’intrusion, évalué sur une cible contrôlée.",
+        "Liste blanche, validation humaine et journal d’audit."
+      ],
+      "en": [
+        "Penetration-testing agent, evaluated on a controlled target.",
+        "Allow-list, human approval and audit log."
+      ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Contexte",
+          [
+            "Projet du module Ethical Hacking en trinôme. L’agent travaille dans un laboratoire isolé : il détecte et documente, sans outil d’exploitation."
+          ]
+        ],
+        [
+          "Réalisation",
+          [
+            "Agent LangGraph qui pilote Nmap, WhatWeb et Nikto, avec un LLM local (Ollama) et un planificateur à règles.",
+            "Liste blanche, validation humaine, kill switch et journal d’audit chaîné par SHA-256."
+          ]
+        ],
+        [
+          "Mon rôle",
+          [
+            "Rapport, présentation et vidéo de démonstration."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "Context",
+          [
+            "Ethical Hacking course project, team of three. The agent works in an isolated lab: it detects and documents, with no exploitation tool."
+          ]
+        ],
+        [
+          "What was done",
+          [
+            "LangGraph agent driving Nmap, WhatWeb and Nikto, with a local LLM (Ollama) and a rule-based planner.",
+            "Allow-list, human approval, kill switch and SHA-256 chained audit log."
+          ]
+        ],
+        [
+          "My role",
+          [
+            "Report, slides and demo video."
+          ]
+        ]
+      ]
+    },
+    "link": "https://github.com/ilias-larabi/autopentest-agent"
+  },
+  {
+    "title": {
+      "fr": "PromptShield AI : protection de chatbot LLM",
+      "en": "PromptShield AI: LLM chatbot protection"
+    },
+    "year": {
+      "fr": "Déc. 2026",
+      "en": "Dec. 2026"
+    },
+    "category": "IA",
+    "stack": [
+      "Python",
+      "SVM",
+      "FastAPI",
+      "Streamlit"
+    ],
+    "bullets": {
+      "fr": [
+        "Détection de prompt injection par règles et SVM.",
+        "API FastAPI, interface Streamlit et 54 tests automatisés."
+      ],
+      "en": [
+        "Prompt injection detection using rules and an SVM.",
+        "FastAPI API, Streamlit interface and 54 automated tests."
+      ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Contexte",
+          [
+            "Protéger un chatbot basé sur un LLM contre l’injection de prompt."
+          ]
+        ],
+        [
+          "Réalisation",
+          [
+            "Détection par règles et classifieur SVM.",
+            "API FastAPI et interface Streamlit."
+          ]
+        ],
+        [
+          "Résultats",
+          [
+            "54 tests automatisés."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "Context",
+          [
+            "Protect an LLM-based chatbot against prompt injection."
+          ]
+        ],
+        [
+          "What was done",
+          [
+            "Detection using rules and an SVM classifier.",
+            "FastAPI API and Streamlit interface."
+          ]
+        ],
+        [
+          "Results",
+          [
+            "54 automated tests."
+          ]
+        ]
+      ]
+    },
+    "link": "https://github.com/Yassineelmostachrik/promptshield-ai"
   },
   {
     "title": {
@@ -593,7 +594,8 @@ window.PROJECTS = [
           ]
         ]
       ]
-    }
+    },
+    "link": "https://github.com/Yassineelmostachrik/file-crypto-cli"
   },
   {
     "title": {

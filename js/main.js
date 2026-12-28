@@ -106,7 +106,9 @@
     });
     body.appendChild(more);
     if (p.link) {
-      var a = el("a", "p-link", lang === "en" ? "Team GitHub repository ↗" : "Dépôt GitHub de l'équipe ↗");
+      var own = p.link.indexOf("github.com/Yassineelmostachrik/") > -1;
+      var a = el("a", "p-link", own ? (lang === "en" ? "GitHub repository ↗" : "Dépôt GitHub ↗")
+        : (lang === "en" ? "Team GitHub repository ↗" : "Dépôt GitHub de l'équipe ↗"));
       a.href = p.link;
       body.appendChild(a);
     }
