@@ -72,83 +72,83 @@
     matrix.dataset.centered = "1";
   }
 
-  /* ---------- Projets ---------- */
+  /* ---------- Projets et langue ---------- */
+
+  var lang = "fr", filter = "", showAll = false, PAGE = 6;
+  try { if (localStorage.getItem("lang") === "en") lang = "en"; } catch (e) {}
+  var q = /[?&]lang=(fr|en)/.exec(location.search);
+  if (q) lang = q[1];
+  var SLUG = { "Red Team": "red", "IA": "ia", "SOC": "soc", "Forensique": "forensics", "Blockchain": "blockchain", "CTF": "ctf" };
+  function catName(c) { return lang === "en" && c === "Forensique" ? "Forensics" : lang === "en" && c === "IA" ? "AI" : c; }
 
   function buildProject(p) {
     var article = el("article", "project");
-    var fig = el("div", "p-fig");
-    var img = el("img");
-    img.src = "assets/covers/" + p.category.toLowerCase() + ".svg";
-    img.onerror = function () { img.onerror = null; img.src = "assets/covers/default.svg"; };
+    var fig = el("div", "p-fig"), img = el("img");
+    img.src = "assets/covers/" + (SLUG[p.category] || "default") + ".svg";
     img.alt = "";
     fig.appendChild(img);
-    article.appendChild(fig);
-
-    var body = el("div", "p-body");
-    var meta = el("p", "p-meta");
-    meta.appendChild(el("span", "p-cat", p.category));
-    meta.appendChild(el("span", null, p.year));
+    var body = el("div", "p-body"), meta = el("p", "p-meta");
+    meta.appendChild(el("span", "p-cat", catName(p.category)));
+    meta.appendChild(el("span", null, p.year[lang]));
     body.appendChild(meta);
-    body.appendChild(el("h3", null, p.title));
-    if (p.bullets && p.bullets.length) body.appendChild(el("p", "p-sum", p.bullets[0]));
-
-    if (p.stack && p.stack.length) {
-      var stack = el("ul", "stack");
-      stack.setAttribute("aria-label", "Technologies");
-      p.stack.forEach(function (s) { stack.appendChild(el("li", null, s)); });
-      body.appendChild(stack);
-    }
-
-    if (p.bullets && p.bullets.length > 1) {
-      var more = el("details");
-      more.appendChild(el("summary", null, "Lire le cas en détail"));
-      var ul = el("ul", "p-bullets");
-      p.bullets.slice(1).forEach(function (b) { ul.appendChild(el("li", null, b)); });
-      more.appendChild(ul);
-      body.appendChild(more);
-    }
-
-    (p.links || []).forEach(function (l) {
-      var a = el("a", "p-link", l.label);
-      a.href = l.url;
-      body.appendChild(a);
-    });
-
+    body.appendChild(el("h3", null, p.title[lang]));
+    body.appendChild(el("p", "p-sum", p.bullets[lang][0]));
+    var stack = el("ul", "stack");
+    p.stack.forEach(function (s) { stack.appendChild(el("li", null, s)); });
+    body.appendChild(stack);
+    var more = el("details"), ul = el("ul", "p-bullets");
+    more.appendChild(el("summary", null, lang === "en" ? "Read the full case" : "Lire le cas en détail"));
+    p.bullets[lang].slice(1).forEach(function (b) { ul.appendChild(el("li", null, b)); });
+    more.appendChild(ul);
+    body.appendChild(more);
+    article.appendChild(fig);
     article.appendChild(body);
     return article;
   }
 
   function renderProjects() {
-    var box = document.getElementById("projects");
-    var filters = document.getElementById("filters");
-    if (!box) return;
-
-    var categories = [];
-    var rows = PROJECTS.map(function (p) {
-      if (categories.indexOf(p.category) === -1) categories.push(p.category);
-      var node = buildProject(p);
-      box.appendChild(node);
-      return { node: node, category: p.category };
-    });
-
-    if (!filters || categories.length < 2) return;
-
-    var buttons = [];
-    function select(value) {
-      buttons.forEach(function (b) {
-        b.node.setAttribute("aria-pressed", String(b.value === value));
-      });
-      rows.forEach(function (r) { r.node.hidden = value !== "" && r.category !== value; });
-    }
-
-    [""].concat(categories).forEach(function (value) {
-      var btn = el("button", null, value === "" ? "Tous" : value);
+    var box = document.getElementById("projects"), filters = document.getElementById("filters");
+    var moreBtn = document.getElementById("more");
+    box.textContent = "";
+    filters.textContent = "";
+    var cats = [""];
+    PROJECTS.forEach(function (p) { if (cats.indexOf(p.category) === -1) cats.push(p.category); });
+    cats.forEach(function (c) {
+      var n = PROJECTS.filter(function (p) { return !c || p.category === c; }).length;
+      var btn = el("button", null, (c ? catName(c) : lang === "en" ? "All" : "Tous") + " " + n);
       btn.type = "button";
-      btn.addEventListener("click", function () { select(value); });
+      btn.setAttribute("aria-pressed", String(c === filter));
+      btn.addEventListener("click", function () { filter = c; renderProjects(); });
       filters.appendChild(btn);
-      buttons.push({ node: btn, value: value });
     });
-    select("");
+    var list = PROJECTS.filter(function (p) { return !filter || p.category === filter; });
+    (filter || showAll ? list : list.slice(0, PAGE)).forEach(function (p) { box.appendChild(buildProject(p)); });
+    moreBtn.hidden = !!filter || PROJECTS.length <= PAGE;
+    moreBtn.textContent = showAll ? (lang === "en" ? "Show fewer" : "Voir moins") : (lang === "en" ? "See all projects" : "Voir tous les projets");
+  }
+
+  function applyLang() {
+    document.documentElement.lang = lang;
+    Array.prototype.forEach.call(document.querySelectorAll("[data-en]"), function (n) {
+      if (n.dataset.fr === undefined) n.dataset.fr = n.innerHTML;
+      n.innerHTML = lang === "en" ? n.dataset.en : n.dataset.fr;
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-lang]"), function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+    });
+    renderProjects();
+  }
+
+  function initLang() {
+    Array.prototype.forEach.call(document.querySelectorAll("[data-lang]"), function (b) {
+      b.addEventListener("click", function () {
+        lang = b.dataset.lang;
+        try { localStorage.setItem("lang", lang); } catch (e) {}
+        applyLang();
+      });
+    });
+    document.getElementById("more").addEventListener("click", function () { showAll = !showAll; renderProjects(); });
+    applyLang();
   }
 
   /* ---------- Contact ---------- */
@@ -202,7 +202,7 @@
 
   initForm();
   renderMatrix();
-  renderProjects();
+  initLang();
   renderContact();
   initTheme();
 })();
