@@ -38,7 +38,66 @@ window.PROJECTS = [
         "Team of three: 4 Docker escape scenarios and Linux hardening.",
         "Critical and high Trivy vulnerabilities brought down from 69 to 0."
       ]
-    }
+    },
+    "details": {
+      "fr": [
+        [
+          "Contexte",
+          [
+            "Projet de fin d’année en trinôme : casser l’isolation d’un laboratoire Docker (WSL Ubuntu), puis la renforcer et mesurer le gain."
+          ]
+        ],
+        [
+          "Réalisation",
+          [
+            "4 scénarios d’évasion : socket Docker monté, mode privilégié, namespace PID de l’hôte avec SYS_PTRACE, volume racine monté.",
+            "Durcissement : profil seccomp, userns-remap, cap_drop ALL, no-new-privileges, lecture seule, limites cgroups.",
+            "Segmentation réseau, modèle de menaces STRIDE / DREAD et politique en code (OPA / Conftest)."
+          ]
+        ],
+        [
+          "Mon rôle",
+          [
+            "Détection à l’exécution avec auditd, CI/CD sécurisé et tests de non-régression."
+          ]
+        ],
+        [
+          "Résultats",
+          [
+            "CVE critiques et élevées (Trivy) de l’image : de 69 à 0 après durcissement."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "Context",
+          [
+            "Final-year team project of three: break the isolation of a Docker lab (WSL Ubuntu), then harden it and measure the gain."
+          ]
+        ],
+        [
+          "What was done",
+          [
+            "4 escape scenarios: mounted Docker socket, privileged mode, host PID namespace with SYS_PTRACE, mounted root volume.",
+            "Hardening: seccomp profile, userns-remap, cap_drop ALL, no-new-privileges, read-only filesystems, cgroup limits.",
+            "Network segmentation, STRIDE / DREAD threat model and policy as code (OPA / Conftest)."
+          ]
+        ],
+        [
+          "My role",
+          [
+            "Runtime detection with auditd, secured CI/CD and non-regression tests."
+          ]
+        ],
+        [
+          "Results",
+          [
+            "Critical and high CVEs (Trivy) in the image: from 69 to 0 after hardening."
+          ]
+        ]
+      ]
+    },
+    "link": "https://github.com/ilias-larabi/pfa-cross-vm-container-escape-"
   },
   {
     "title": {
@@ -65,7 +124,52 @@ window.PROJECTS = [
         "Penetration-testing agent, evaluated on a controlled target.",
         "Allow-list, human approval and audit log."
       ]
-    }
+    },
+    "details": {
+      "fr": [
+        [
+          "Contexte",
+          [
+            "Projet du module Ethical Hacking en trinôme. L’agent travaille dans un laboratoire isolé : il détecte et documente, sans outil d’exploitation."
+          ]
+        ],
+        [
+          "Réalisation",
+          [
+            "Agent LangGraph qui pilote Nmap, WhatWeb et Nikto, avec un LLM local (Ollama) et un planificateur à règles.",
+            "Liste blanche, validation humaine, kill switch et journal d’audit chaîné par SHA-256."
+          ]
+        ],
+        [
+          "Mon rôle",
+          [
+            "Rapport, présentation et vidéo de démonstration."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "Context",
+          [
+            "Ethical Hacking course project, team of three. The agent works in an isolated lab: it detects and documents, with no exploitation tool."
+          ]
+        ],
+        [
+          "What was done",
+          [
+            "LangGraph agent driving Nmap, WhatWeb and Nikto, with a local LLM (Ollama) and a rule-based planner.",
+            "Allow-list, human approval, kill switch and SHA-256 chained audit log."
+          ]
+        ],
+        [
+          "My role",
+          [
+            "Report, slides and demo video."
+          ]
+        ]
+      ]
+    },
+    "link": "https://github.com/ilias-larabi/autopentest-agent"
   },
   {
     "title": {
@@ -93,6 +197,36 @@ window.PROJECTS = [
         "Network detection and monitoring with Wazuh, Suricata, Snort, Kibana and Zabbix.",
         "Validated on simulated scenarios."
       ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Réalisation",
+          [
+            "Détection et supervision réseau avec Wazuh, Suricata, Snort, Kibana et Zabbix."
+          ]
+        ],
+        [
+          "Résultats",
+          [
+            "Détections validées sur des scénarios simulés."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "What was done",
+          [
+            "Network detection and monitoring with Wazuh, Suricata, Snort, Kibana and Zabbix."
+          ]
+        ],
+        [
+          "Results",
+          [
+            "Detections validated on simulated scenarios."
+          ]
+        ]
+      ]
     }
   },
   {
@@ -117,6 +251,38 @@ window.PROJECTS = [
       "en": [
         "Memory analysis with Volatility 3 and disk investigation.",
         "Persistence, timeline, indicators of compromise and MITRE ATT&CK."
+      ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Réalisation",
+          [
+            "Analyse de la mémoire avec Volatility 3 et investigation du disque d’un poste Windows."
+          ]
+        ],
+        [
+          "Axes d’analyse",
+          [
+            "Mécanismes de persistance et chronologie des événements.",
+            "Indicateurs de compromission et correspondance MITRE ATT&CK."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "What was done",
+          [
+            "Memory analysis with Volatility 3 and disk investigation of a Windows host."
+          ]
+        ],
+        [
+          "Analysis areas",
+          [
+            "Persistence mechanisms and event timeline.",
+            "Indicators of compromise and MITRE ATT&CK mapping."
+          ]
+        ]
       ]
     }
   },
@@ -144,6 +310,50 @@ window.PROJECTS = [
       "en": [
         "Prompt injection detection using rules and an SVM.",
         "FastAPI API, Streamlit interface and 54 automated tests."
+      ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Contexte",
+          [
+            "Protéger un chatbot basé sur un LLM contre l’injection de prompt."
+          ]
+        ],
+        [
+          "Réalisation",
+          [
+            "Détection par règles et classifieur SVM.",
+            "API FastAPI et interface Streamlit."
+          ]
+        ],
+        [
+          "Résultats",
+          [
+            "54 tests automatisés."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "Context",
+          [
+            "Protect an LLM-based chatbot against prompt injection."
+          ]
+        ],
+        [
+          "What was done",
+          [
+            "Detection using rules and an SVM classifier.",
+            "FastAPI API and Streamlit interface."
+          ]
+        ],
+        [
+          "Results",
+          [
+            "54 automated tests."
+          ]
+        ]
       ]
     }
   },
@@ -175,6 +385,50 @@ window.PROJECTS = [
         "BERT-based anti-spam gateway: 97.8% precision, 0.976 F1 score.",
         "JWT, React interface and PostgreSQL across 4 Docker containers."
       ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Contexte",
+          [
+            "Passerelle qui détecte et bloque les e-mails indésirables."
+          ]
+        ],
+        [
+          "Réalisation",
+          [
+            "Modèle BERT affiné, filtre Milter Python relié à Sendmail et API FastAPI avec JWT.",
+            "Tableau de bord React / TypeScript, PostgreSQL, 4 conteneurs Docker."
+          ]
+        ],
+        [
+          "Résultats",
+          [
+            "Précision 97,8 %, score F1 0,976."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "Context",
+          [
+            "A gateway that detects and blocks unwanted email."
+          ]
+        ],
+        [
+          "What was done",
+          [
+            "Fine-tuned BERT model, Python Milter filter connected to Sendmail, and a FastAPI API with JWT.",
+            "React / TypeScript dashboard, PostgreSQL, 4 Docker containers."
+          ]
+        ],
+        [
+          "Results",
+          [
+            "97.8% precision, 0.976 F1 score."
+          ]
+        ]
+      ]
     }
   },
   {
@@ -203,6 +457,38 @@ window.PROJECTS = [
         "Decentralised app to manage medical appointments.",
         "Solidity smart contract with role management, tested on Ganache."
       ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Contexte",
+          [
+            "Application décentralisée pour gérer les rendez-vous médicaux."
+          ]
+        ],
+        [
+          "Réalisation",
+          [
+            "Smart contract Solidity avec rôles (médecin, patient, administrateur), statuts et modificateurs de sécurité.",
+            "Intégration de MetaMask via Web3.js, tests sur Ganache."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "Context",
+          [
+            "Decentralised application to manage medical appointments."
+          ]
+        ],
+        [
+          "What was done",
+          [
+            "Solidity smart contract with roles (doctor, patient, admin), statuses and security modifiers.",
+            "MetaMask integration through Web3.js, tested on Ganache."
+          ]
+        ]
+      ]
     }
   },
   {
@@ -228,6 +514,26 @@ window.PROJECTS = [
       "en": [
         "10 challenges solved (web, reverse, forensics).",
         "SQLi, IDOR, Flask tokens, Pickle deserialisation, RCE, AST sandbox bypass."
+      ]
+    },
+    "details": {
+      "fr": [
+        [
+          "Résultats",
+          [
+            "10 challenges résolus : SQLi, IDOR, tokens Flask, désérialisation Pickle, RCE, bypass de sandbox AST.",
+            "KASBAH EMSI : serious game de gestion de crise cyber avec CyberSup."
+          ]
+        ]
+      ],
+      "en": [
+        [
+          "Results",
+          [
+            "10 challenges solved: SQLi, IDOR, Flask tokens, Pickle deserialisation, RCE, AST sandbox bypass.",
+            "KASBAH EMSI: cyber crisis management serious game with CyberSup."
+          ]
+        ]
       ]
     }
   }

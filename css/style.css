@@ -703,3 +703,5 @@ summary { cursor: pointer; color: var(--link); font-weight: 700; }
 .langs b { font-weight: 400; }
 .more { text-align: center; margin-top: 1.5rem; }
 .more .btn { background: var(--surface); cursor: pointer; font: 600 1rem var(--font-body); }
+details h4 { margin: 1rem 0 0; font: 700 1rem var(--font-body); }
+details .p-bullets { margin-top: .4rem; }

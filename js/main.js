@@ -96,11 +96,20 @@
     var stack = el("ul", "stack");
     p.stack.forEach(function (s) { stack.appendChild(el("li", null, s)); });
     body.appendChild(stack);
-    var more = el("details"), ul = el("ul", "p-bullets");
+    var more = el("details");
     more.appendChild(el("summary", null, lang === "en" ? "Read the full case" : "Lire le cas en détail"));
-    p.bullets[lang].slice(1).forEach(function (b) { ul.appendChild(el("li", null, b)); });
-    more.appendChild(ul);
+    p.details[lang].forEach(function (sec) {
+      var ul = el("ul", "p-bullets");
+      more.appendChild(el("h4", null, sec[0]));
+      sec[1].forEach(function (b) { ul.appendChild(el("li", null, b)); });
+      more.appendChild(ul);
+    });
     body.appendChild(more);
+    if (p.link) {
+      var a = el("a", "p-link", lang === "en" ? "Team GitHub repository ↗" : "Dépôt GitHub de l'équipe ↗");
+      a.href = p.link;
+      body.appendChild(a);
+    }
     article.appendChild(fig);
     article.appendChild(body);
     return article;
