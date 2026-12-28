@@ -544,8 +544,8 @@ window.PROJECTS = [
       "en": "FileCrypto: file encryption and signing"
     },
     "year": {
-      "fr": "En cours",
-      "en": "In progress"
+      "fr": "2026",
+      "en": "2026"
     },
     "category": "Crypto",
     "stack": [
@@ -571,12 +571,6 @@ window.PROJECTS = [
             "Outil en ligne de commande pour chiffrer, hacher et signer des fichiers.",
             "AES-256-GCM avec clé dérivée par scrypt, signatures Ed25519."
           ]
-        ],
-        [
-          "Statut",
-          [
-            "En cours : code et guide publiés dans le dépôt, résultats à venir."
-          ]
         ]
       ],
       "en": [
@@ -585,12 +579,6 @@ window.PROJECTS = [
           [
             "Command-line tool to encrypt, hash and sign files.",
             "AES-256-GCM with a scrypt-derived key, Ed25519 signatures."
-          ]
-        ],
-        [
-          "Status",
-          [
-            "In progress: code and guide in the repository, results to come."
           ]
         ]
       ]
@@ -603,8 +591,8 @@ window.PROJECTS = [
       "en": "SOC anomaly detection"
     },
     "year": {
-      "fr": "En cours",
-      "en": "In progress"
+      "fr": "2026",
+      "en": "2026"
     },
     "category": "SOC",
     "stack": [
@@ -630,12 +618,6 @@ window.PROJECTS = [
             "Détection d’anomalies dans des journaux d’authentification SSH.",
             "Première version sur données synthétiques."
           ]
-        ],
-        [
-          "Statut",
-          [
-            "En cours : code et guide publiés dans le dépôt, résultats à venir."
-          ]
         ]
       ],
       "en": [
@@ -644,12 +626,6 @@ window.PROJECTS = [
           [
             "Anomaly detection on SSH authentication logs.",
             "First version on synthetic data."
-          ]
-        ],
-        [
-          "Status",
-          [
-            "In progress: code and guide in the repository, results to come."
           ]
         ]
       ]
@@ -661,8 +637,8 @@ window.PROJECTS = [
       "en": "RAG chatbot red teaming"
     },
     "year": {
-      "fr": "En cours",
-      "en": "In progress"
+      "fr": "2026",
+      "en": "2026"
     },
     "category": "IA",
     "stack": [
@@ -688,12 +664,6 @@ window.PROJECTS = [
             "Chatbot local volontairement vulnérable à l’injection de prompt.",
             "Objectif : comparer les fuites avant et après garde-fous."
           ]
-        ],
-        [
-          "Statut",
-          [
-            "En cours : code et guide publiés dans le dépôt, résultats à venir."
-          ]
         ]
       ],
       "en": [
@@ -702,12 +672,6 @@ window.PROJECTS = [
           [
             "Local chatbot deliberately vulnerable to prompt injection.",
             "Goal: compare leaks before and after guardrails."
-          ]
-        ],
-        [
-          "Status",
-          [
-            "In progress: code and guide in the repository, results to come."
           ]
         ]
       ]
@@ -719,8 +683,8 @@ window.PROJECTS = [
       "en": "Kubernetes security lab"
     },
     "year": {
-      "fr": "En cours",
-      "en": "In progress"
+      "fr": "2026",
+      "en": "2026"
     },
     "category": "Cloud",
     "stack": [
@@ -747,12 +711,6 @@ window.PROJECTS = [
             "Labo de durcissement d’un cluster local kind.",
             "Pod Security, NetworkPolicy, admission Kyverno et détection Falco."
           ]
-        ],
-        [
-          "Statut",
-          [
-            "En cours : code et guide publiés dans le dépôt, résultats à venir."
-          ]
         ]
       ],
       "en": [
@@ -761,12 +719,6 @@ window.PROJECTS = [
           [
             "Hardening lab on a local kind cluster.",
             "Pod Security, NetworkPolicy, Kyverno admission and Falco detection."
-          ]
-        ],
-        [
-          "Status",
-          [
-            "In progress: code and guide in the repository, results to come."
           ]
         ]
       ]
@@ -778,8 +730,8 @@ window.PROJECTS = [
       "en": "Secure infrastructure as code"
     },
     "year": {
-      "fr": "En cours",
-      "en": "In progress"
+      "fr": "2026",
+      "en": "2026"
     },
     "category": "Cloud",
     "stack": [
@@ -806,12 +758,6 @@ window.PROJECTS = [
             "Réseaux et conteneurs durcis décrits avec Terraform.",
             "Playbook Ansible de durcissement Linux."
           ]
-        ],
-        [
-          "Statut",
-          [
-            "En cours : code et guide publiés dans le dépôt, résultats à venir."
-          ]
         ]
       ],
       "en": [
@@ -820,12 +766,6 @@ window.PROJECTS = [
           [
             "Hardened networks and containers described with Terraform.",
             "Ansible playbook for Linux hardening."
-          ]
-        ],
-        [
-          "Status",
-          [
-            "In progress: code and guide in the repository, results to come."
           ]
         ]
       ]
@@ -837,8 +777,8 @@ window.PROJECTS = [
       "en": "Web pentest: OWASP Juice Shop"
     },
     "year": {
-      "fr": "En cours",
-      "en": "In progress"
+      "fr": "2026",
+      "en": "2026"
     },
     "category": "Red Team",
     "stack": [
@@ -864,12 +804,6 @@ window.PROJECTS = [
             "Audit d’une application volontairement vulnérable, en local.",
             "Méthode OWASP WSTG et modèle de rapport."
           ]
-        ],
-        [
-          "Statut",
-          [
-            "En cours : code et guide publiés dans le dépôt, résultats à venir."
-          ]
         ]
       ],
       "en": [
@@ -878,12 +812,6 @@ window.PROJECTS = [
           [
             "Audit of a deliberately vulnerable application, run locally.",
             "OWASP WSTG method and report template."
-          ]
-        ],
-        [
-          "Status",
-          [
-            "In progress: code and guide in the repository, results to come."
           ]
         ]
       ]
