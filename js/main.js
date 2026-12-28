@@ -76,20 +76,21 @@
 
   function buildProject(p) {
     var article = el("article", "project");
-
-    var meta = el("div", "p-meta");
-    meta.appendChild(el("span", "p-year", p.year));
-    meta.appendChild(el("span", "p-cat", p.category));
-    article.appendChild(meta);
+    var fig = el("div", "p-fig");
+    var img = el("img");
+    img.src = "assets/covers/" + p.category.toLowerCase() + ".svg";
+    img.onerror = function () { img.onerror = null; img.src = "assets/covers/default.svg"; };
+    img.alt = "";
+    fig.appendChild(img);
+    article.appendChild(fig);
 
     var body = el("div", "p-body");
+    var meta = el("p", "p-meta");
+    meta.appendChild(el("span", "p-cat", p.category));
+    meta.appendChild(el("span", null, p.year));
+    body.appendChild(meta);
     body.appendChild(el("h3", null, p.title));
-
-    if (p.bullets && p.bullets.length) {
-      var ul = el("ul", "p-bullets");
-      p.bullets.forEach(function (b) { ul.appendChild(el("li", null, b)); });
-      body.appendChild(ul);
-    }
+    if (p.bullets && p.bullets.length) body.appendChild(el("p", "p-sum", p.bullets[0]));
 
     if (p.stack && p.stack.length) {
       var stack = el("ul", "stack");
@@ -98,17 +99,20 @@
       body.appendChild(stack);
     }
 
-    if (p.links && p.links.length) {
-      var links = el("ul", "p-links");
-      p.links.forEach(function (l) {
-        var li = el("li");
-        var a = el("a", null, l.label);
-        a.href = l.url;
-        li.appendChild(a);
-        links.appendChild(li);
-      });
-      body.appendChild(links);
+    if (p.bullets && p.bullets.length > 1) {
+      var more = el("details");
+      more.appendChild(el("summary", null, "Lire le cas en détail"));
+      var ul = el("ul", "p-bullets");
+      p.bullets.slice(1).forEach(function (b) { ul.appendChild(el("li", null, b)); });
+      more.appendChild(ul);
+      body.appendChild(more);
     }
+
+    (p.links || []).forEach(function (l) {
+      var a = el("a", "p-link", l.label);
+      a.href = l.url;
+      body.appendChild(a);
+    });
 
     article.appendChild(body);
     return article;
@@ -184,6 +188,19 @@
     });
   }
 
+  function initForm() {
+    var form = document.getElementById("mail-form");
+    if (!form) return;
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!form.reportValidity()) return;
+      var f = form.elements;
+      location.href = "mailto:" + SITE.email + "?subject=" + encodeURIComponent(f.subject.value) +
+        "&body=" + encodeURIComponent(f.message.value + "\n\n" + f.name.value);
+    });
+  }
+
+  initForm();
   renderMatrix();
   renderProjects();
   renderContact();
